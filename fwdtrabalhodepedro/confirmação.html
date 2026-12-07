@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Confirmação - Elegance</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="logo1.png" type="image/png">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    
+    <div class="site-container">
+    
+    <header class="header">
+      <div class="logo-container">
+        <div class="logo-icon">✿</div>
+         <span class="logo-text">Elegance</span>
+        
+      </div>
+
+      <nav>
+
+        <ul class="nav-menu">
+
+          <li><a href="index.html">Home</a></li>
+          <li><a href="serviço.html">Serviço</a></li>
+          <li><a href="profissional.html">Profissional</a></li>
+          <li><a href="horário.html">Horário</a></li>
+          <li><a href="confirmação.html">Confirmação</a></li>
+          
+        </ul>
+
+      </nav>
+
+    </header>
+
+   
+     <section id="screen-confirmacao" class="screen active">
+      <div class="confirmation-box">
+        <div class="summary-title">RESUMO DO AGENDAMENTO</div>
+        <div class="summary-details">
+          <div>
+            SERVIÇO<br>
+            PROFISSIONAL<br>
+            DATA<br>
+            HORA<br><br>
+            TOTAL
+          </div>
+        
+          <div style="text-align: right;">
+           <span id="resumo-servico">---</span><br>
+           <span id="resumo-profissional">---</span><br>
+           <span id="resumo-data">---</span><br>
+           <span id="resumo-horario">---</span><br><br>
+           <strong id="resumo-valor">R$ 0,00</strong>
+          </div>
+
+        </div>
+        </div>
+
+      <div class="form-inputs">
+        <label class="input-label">CONFIRME SEUS DADOS:</label>
+        <input type="text" id="input-nome" placeholder="NOME COMPLETO">
+        <input type="text" id="input-telefone" placeholder="TELEFONE/WHATSAPP">
+      </div>
+
+      <div class="nav-buttons-footer">
+
+    <a href="horário.html" class="btn-action">
+        VOLTAR
+    </a>
+<button type="button" class="btn-action" onclick="finalizarAgendamento()">
+  CONFIRMAR AGENDAMENTO
+</button>
+
+
+</div>
+    </section>
+
+    <footer class="footer">
+      Salão de Beleza - Elegance
+    </footer>
+
+</body>
+
+</html>

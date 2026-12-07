@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Elegance - Salão de Beleza</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="logo1.png" type="image/png">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    
+  <div class="site-container">
+    
+    <header class="header">
+      <div class="logo-container">
+        <div class="logo-icon">✿</div>
+         <span class="logo-text">Elegance</span>
+        
+      </div>
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="serviço.html">Serviço</a></li>
+          <li><a href="profissional.html">Profissional</a></li>
+          <li><a href="horário.html">Horário</a></li>
+          <li><a href="confirmação.html">Confirmação</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    
+    <main class="content-section">
+      <div class="grid-container">
+        
+        
+        <div class="text-column">
+          <h2 class="section-title">Sobre Nós</h2>
+          <div class="text-content">
+            <p><strong>Nosso Compromisso com a ODS 3 (Saúde e Bem-Estar)</strong></p>
+            <p>No Salão Elegance, acreditamos que cuidar de você é cuidar da sua saúde. Alinhados ao Objetivo de Desenvolvimento Sustentável 3 da ONU:</p>
+            <ul>
+              <li>• Adotamos rigorosos padrões de biossegurança e esterilização.</li>
+              <li>• Utilizamos produtos que respeitam a integridade da sua pele e cabelo.</li>
+              <li>• Oferecemos um ambiente seguro e acolhedor focado no seu relaxamento e equilíbrio emocional.</li>
+            </ul>
+          </div>
+        </div>
+
+        
+        <div class="image-column">
+          <div class="image-wrapper">
+            <img src="LOGO HOME.jpeg" alt="Salão Elegance e ODS 3">
+          </div>
+
+          <a href="serviço.html" class="btn-agendar">
+    AGENDE SEU SERVIÇO
+</a>
+
+        </div>
+
+      </div>
+
+      <div id="card-confirmacao" class="card-confirmação">
+      <h3 style="margin-top: 0;">Olá, <span id="conf-nome"></span>! ✨</h3>
+      <p>Seu agendamento foi confirmado com os seguintes dados:</p>
+  
+      <ul style="list-style: none; padding: 0; line-height: 1.8;">
+        <li><strong>Telefone:</strong> <span id="conf-telefone"></span></li>
+        <li><strong>Serviço(s):</strong> <span id="conf-servico"></span></li>
+        <li><strong>Profissional:</strong> <span id="conf-profissional"></span></li>
+        <li><strong>Data:</strong> <span id="conf-data"></span></li>
+        <li><strong>Horário:</strong> <span id="conf-horario"></span></li>
+        <li><strong>Valor Total:</strong> <span id="conf-valor"></span></li>
+      </ul>
+      </div>
+
+    </main>
+
+    
+    <footer class="footer">
+      Salão de Beleza - Elegance
+    </footer>
+  </div>
+
+
+</body>
+</html>

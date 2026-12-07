@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+ 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Serviço - Elegance</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="logo1.png" type="image/png">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="site-container">
+    
+    <header class="header">
+      <div class="logo-container">
+        <div class="logo-icon">✿</div>
+         <span class="logo-text">Elegance</span>
+        
+      </div>
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="serviço.html">Serviço</a></li>
+          <li><a href="profissional.html">Profissional</a></li>
+          <li><a href="horário.html">Horário</a></li>
+          <li><a href="confirmação.html">Confirmação</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section id="screen-servico" class="screen active">
+
+      <h2 class="section-title">NOSSOS SERVIÇOS</h2>
+
+      <div class="subtitle-list">
+
+        <div><span class="subtitle-badge">BELEZA EM CADA DETALHE</span></div>
+
+        <div><span class="subtitle-badge">ESCOLHA O SERVIÇO IDEAL PARA VOCÊ</span></div>
+
+        <div><span class="subtitle-badge">E SINTA A DIFERENÇA NO SEU BEM-ESTAR</span></div>
+
+      </div>
+
+      <div class="options-grid">
+
+        <button type="button" class="option-btn"
+        onclick="selecionarServico(this)">
+        CORTE DE CABELO
+        <p class="preço">(R$ 25,00)</p>
+        </button>
+
+        <button type="button" class="option-btn"
+        onclick="selecionarServico(this)">
+        COLORAÇÃO
+        <p class="preço">(R$ 45,00)</p>
+        </button>
+
+        <button type="button" class="option-btn"
+        onclick="selecionarServico(this)">
+        MANICURE / PEDICURE
+        <p class="preço">(R$ 75,00)</p>
+        </button>
+
+        <button type="button" class="option-btn"
+        onclick="selecionarServico(this)">
+        ESCOVA E PENTEADO
+        <p class="preço">(R$ 65,00)</p>
+        </button>
+
+      </div>
+
+<p id="mensagem" aria-live="polite"></p>
+
+<div class="nav-buttons-footer">
+
+    <a href="index.html" class="btn-action">
+        VOLTAR
+    </a>
+
+    <a href="profissional.html" class="btn-action">
+        PRÓXIMO
+    </a>
+
+</div>
+
+
+
+    
+    </section>
+
+    <footer class="footer">
+      Salão de Beleza - Elegance
+    </footer>
+
+</body>
+
+</html>

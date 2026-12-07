@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Serviço - Elegance</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="logo1.png" type="image/png">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="site-container">
+    
+    <header class="header">
+      <div class="logo-container">
+        <div class="logo-icon">✿</div>
+         <span class="logo-text">Elegance</span>
+        
+      </div>
+
+      <nav>
+
+        <ul class="nav-menu">
+
+          <li><a href="index.html">Home</a></li>
+          <li><a href="serviço.html">Serviço</a></li>
+          <li><a href="profissional.html">Profissional</a></li>
+          <li><a href="horário.html">Horário</a></li>
+          <li><a href="confirmação.html">Confirmação</a></li>
+
+        </ul>
+
+      </nav>
+
+    </header>
+
+   
+     <section id="screen-horario" class="screen active">
+      <div class="horario-container">
+        <div>
+          <div class="input-group">
+            <label class="input-label">DATA:</label>
+            <input type="date" class="input-field" placeholder="DD/MM/AAAA" 
+            oninput="selecionarData(this)">
+          </div>
+
+          <div class="input-group">
+            <label class="input-label">HORÁRIOS DISPONÍVEIS:</label>
+            <div class="time-grid">
+              <button class="time-btn option-btn" onclick="selecionarHorário(this)">09:00</button>
+              <button class="time-btn option-btn" onclick="selecionarHorário(this)">10:00</button>
+              <button class="time-btn option-btn" onclick="selecionarHorário(this)">11:00</button>
+              <button class="time-btn option-btn" onclick="selecionarHorário(this)">14:00</button>
+              <button class="time-btn option-btn" onclick="selecionarHorário(this)">15:00</button>
+              <button class="time-btn option-btn" onclick="selecionarHorário(this)">16:00</button>
+              <button class="time-btn option-btn" onclick="selecionarHorário(this)">17:00</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="calendar-icon-box">
+          <div class="calendar-graphic"></div>
+        </div>
+      </div>
+
+      <div class="nav-buttons-footer">
+
+    <a href="profissional.html" class="btn-action">
+        VOLTAR
+    </a>
+
+    <a href="confirmação.html" class="btn-action">
+        PRÓXIMO
+    </a>
+
+</div>
+    </section>
+    
+    
+    <footer class="footer">
+      Salão de Beleza - Elegance
+    </footer>
+
+</body>
+
+</html>
